@@ -9,7 +9,10 @@ app = FastAPI(title="LLM Chat App")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],  # Vite default port
+    allow_origins=[
+        "http://localhost:5173",
+        "https://llm-chat-frontend-a2no.onrender.com",
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )
